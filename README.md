@@ -1,7 +1,6 @@
 # 🌱 SmartFarm Plant1 — Auto Watering System
 
 ระบบรดน้ำต้นไม้อัตโนมัติด้วย ESP32 + MQTT + Web Dashboard  
-พัฒนาสำหรับวิชา **CS423 Internet of Things and Applications**
 
 ---
 
@@ -140,8 +139,3 @@ Simulation: Wokwi (https://wokwi.com)
 
 ---
 
-## 👤 ผู้พัฒนา
-
-- **aumjirnwbu** — CS423 Internet of Things and Applications
-- Broker: HiveMQ Public Broker
-- Simulation: Wokwi ESP32
